@@ -12,15 +12,6 @@ The analysis is structured to mirror the kind of retention work done at streamin
 
 ---
 
-## Key Questions
-
-- Which subscriber behaviors and contract features are most associated with churn?
-- Can we accurately predict which subscribers are at risk of canceling?
-- Which model performs better for this problem — logistic regression or random forest?
-- What actionable insights can we extract from feature importance?
-
----
-
 ## Analysis Highlights
 
 - Churn rate breakdown by contract type, tenure, and monthly charges
